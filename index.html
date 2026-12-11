@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Developer portfolio — selected projects, skills, experience and contact information." />
+  <meta name="theme-color" content="#0b1020" />
+  <title>Alex Morgan — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Manrope','sans-serif'], mono: ['DM Mono','monospace'] }, colors: { ink:'#0b1020', panel:'#111a2e', mint:'#78f0c3', muted:'#9aa8bd' } } } };
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-ink text-white font-sans antialiased">
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="fixed top-0 z-50 w-full border-b border-white/10 bg-ink/80 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
+      <a href="#home" class="font-mono text-lg font-medium tracking-tight"><span class="text-mint">&lt;</span>alex<span class="text-mint"> /&gt;</span></a>
+      <button id="menuButton" class="rounded-lg border border-white/15 p-2 md:hidden" aria-label="Toggle navigation" aria-expanded="false"><svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div id="navLinks" class="nav-links hidden items-center gap-7 text-sm text-slate-300 md:flex">
+        <a href="#about" class="nav-link">About</a><a href="#skills" class="nav-link">Skills</a><a href="#projects" class="nav-link">Projects</a><a href="#experience" class="nav-link">Experience</a><a href="#contact" class="rounded-full bg-mint px-5 py-2.5 font-bold text-ink transition hover:scale-105">Let's talk <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section mx-auto grid min-h-screen max-w-6xl items-center gap-12 px-5 pb-20 pt-32 md:grid-cols-[1.15fr_.85fr]">
+      <div class="relative z-10">
+        <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-mint/25 bg-mint/10 px-4 py-2 text-xs font-mono text-mint"><span class="h-2 w-2 animate-pulse rounded-full bg-mint"></span> AVAILABLE FOR SELECT PROJECTS</div>
+        <p class="mb-4 font-mono text-sm text-mint">HELLO, I'M ALEX MORGAN</p>
+        <h1 class="max-w-3xl text-5xl font-extrabold leading-[1.08] tracking-tight sm:text-6xl lg:text-7xl">I build digital<br><span class="gradient-text">things that work.</span></h1>
+        <p class="mt-7 max-w-xl text-lg leading-8 text-muted">A full-stack developer turning thoughtful ideas into fast, accessible and delightful web experiences.</p>
+        <div class="mt-9 flex flex-wrap gap-4">
+          <a href="#projects" class="rounded-full bg-mint px-6 py-3.5 text-sm font-extrabold text-ink transition hover:-translate-y-1 hover:shadow-lg hover:shadow-mint/20">Explore my work <span aria-hidden="true">↗</span></a>
+          <a href="#contact" class="rounded-full border border-white/20 px-6 py-3.5 text-sm font-bold transition hover:border-mint hover:text-mint">Get in touch</a>
+        </div>
+        <div class="mt-14 flex flex-wrap gap-8 text-sm text-muted">
+          <div><strong class="block text-2xl text-white">4+</strong>Years building</div><div><strong class="block text-2xl text-white">25+</strong>Projects shipped</div><div><strong class="block text-2xl text-white">12</strong>Happy clients</div>
+        </div>
+      </div>
+      <div class="relative mx-auto w-full max-w-md">
+        <div class="profile-card relative overflow-hidden rounded-[2rem] border border-white/10 bg-panel p-5 shadow-2xl shadow-black/40">
+          <div class="flex items-center gap-2 border-b border-white/10 pb-4"><span class="h-2.5 w-2.5 rounded-full bg-rose-400"></span><span class="h-2.5 w-2.5 rounded-full bg-amber-300"></span><span class="h-2.5 w-2.5 rounded-full bg-mint"></span><span class="ml-auto font-mono text-xs text-slate-500">developer.js</span></div>
+          <div class="py-8 font-mono text-sm leading-8">
+            <p><span class="code-purple">const</span> developer = {</p>
+            <p class="pl-5"><span class="code-blue">name</span>: <span class="code-green">'Alex Morgan'</span>,</p>
+            <p class="pl-5"><span class="code-blue">role</span>: <span class="code-green">'Full-stack developer'</span>,</p>
+            <p class="pl-5"><span class="code-blue">focus</span>: [</p>
+            <p class="pl-10 code-green">'Clean code',</p><p class="pl-10 code-green">'Great UX',</p><p class="pl-10 code-green">'Useful products'</p>
+            <p class="pl-5">],</p><p class="pl-5"><span class="code-blue">coffee</span>: <span class="code-purple">true</span></p><p>};</p>
+            <p class="mt-5 text-slate-500">// Let's make something meaningful.</p>
+            <p><span class="code-purple">while</span> (idea) { <span class="code-blue">build</span>(idea); }</p>
+          </div>
+          <div class="flex items-center justify-between rounded-xl border border-mint/15 bg-mint/5 px-4 py-3"><span class="text-xs text-slate-400">Currently crafting</span><span class="font-mono text-xs text-mint">the next big idea <span class="blink">▍</span></span></div>
+        </div>
+        <div class="float-chip absolute -left-7 top-16 rounded-2xl border border-white/10 bg-[#17243b] px-4 py-3 shadow-xl"><span class="text-xl">⚡</span><span class="ml-2 text-xs font-semibold">Performance first</span></div>
+        <div class="float-chip absolute -right-4 bottom-16 rounded-2xl border border-white/10 bg-[#17243b] px-4 py-3 shadow-xl"><span class="text-xl">✳</span><span class="ml-2 text-xs font-semibold">Pixel attention</span></div>
+      </div>
+    </section>
+
+    <section id="about" class="section-wrap">
+      <div class="section-label">01 / ABOUT ME</div>
+      <div class="grid gap-10 md:grid-cols-[.8fr_1.2fr]">
+        <h2 class="section-title">Curious by nature.<br><span class="gradient-text">Developer by craft.</span></h2>
+        <div class="space-y-5 text-base leading-8 text-muted"><p>I'm a developer who enjoys solving real problems with simple, reliable technology. I work across the stack — from shaping an idea and designing data models to building polished interfaces and shipping production-ready applications.</p><p>I value clear communication, maintainable code, accessibility and the small details that make a product feel considered. Outside the editor, you'll find me learning something new, contributing to the community or enjoying a very necessary coffee.</p>
+          <div class="grid grid-cols-2 gap-4 pt-3 sm:grid-cols-3"><div class="mini-stat"><span>Based in</span><strong>Your City</strong></div><div class="mini-stat"><span>Education</span><strong>Degree / Course</strong></div><div class="mini-stat"><span>Languages</span><strong>English, ...</strong></div></div>
+          <a class="inline-flex items-center gap-2 pt-2 text-sm font-bold text-mint hover:gap-4" href="assets/resume.txt" download>Download résumé <span>↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-wrap">
+      <div class="section-label">02 / TOOLKIT</div><h2 class="section-title mb-4">Tools of the trade<span class="text-mint">.</span></h2><p class="mb-10 max-w-2xl text-muted">A practical toolkit for taking products from first sketch to production and beyond.</p>
+      <div class="grid gap-5 md:grid-cols-2">
+        <div class="skill-panel"><h3>Frontend development</h3><p>Building responsive, accessible interfaces that feel great on every screen.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Tailwind CSS</span><span>Next.js</span></div></div>
+        <div class="skill-panel"><h3>Backend development</h3><p>Designing dependable APIs, services and data flows.</p><div class="tags"><span>Node.js</span><span>Express</span><span>Python</span><span>REST APIs</span><span>Authentication</span><span>PHP</span></div></div>
+        <div class="skill-panel"><h3>Databases & infrastructure</h3><p>Choosing the right foundations and keeping applications healthy.</p><div class="tags"><span>PostgreSQL</span><span>MongoDB</span><span>MySQL</span><span>Firebase</span><span>Docker</span><span>Vercel</span></div></div>
+        <div class="skill-panel"><h3>Workflow & collaboration</h3><p>Working transparently, iterating quickly and shipping with confidence.</p><div class="tags"><span>Git</span><span>GitHub</span><span>Figma</span><span>Jira</span><span>Testing</span><span>Agile</span></div></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-wrap">
+      <div class="section-label">03 / SELECTED WORK</div><div class="mb-10 flex flex-wrap items-end justify-between gap-5"><div><h2 class="section-title">Things I've built<span class="text-mint">.</span></h2><p class="mt-3 text-muted">A few projects that show how I think and what I can do.</p></div><span class="font-mono text-xs text-slate-500">01 — 03</span></div>
+      <div class="grid gap-6 lg:grid-cols-3">
+        <article class="project-card"><div class="project-art art-one"><div class="mock-browser"><div class="mock-top"><i></i><i></i><i></i></div><div class="mock-content"><div class="mock-line w-1/2"></div><div class="mock-hero"></div><div class="mock-grid"><b></b><b></b><b></b></div></div></div></div><div class="p-6"><div class="mb-3 flex items-center justify-between"><span class="font-mono text-xs text-mint">WEB APPLICATION</span><span class="text-xs text-slate-500">2025</span></div><h3 class="text-xl font-bold">SaaS Dashboard</h3><p class="mt-3 text-sm leading-6 text-muted">A clean analytics workspace with interactive charts, user roles and a responsive interface.</p><div class="tags mt-5"><span>React</span><span>Node.js</span><span>PostgreSQL</span></div><div class="mt-6 flex gap-5 text-sm font-bold"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="#" target="_blank" rel="noreferrer">Live demo ↗</a></div></div></article>
+        <article class="project-card"><div class="project-art art-two"><div class="shop-window"><div class="shop-head">studio<span>shop.</span></div><div class="shop-photo"></div><div class="shop-lines"><b></b><i></i></div></div></div><div class="p-6"><div class="mb-3 flex items-center justify-between"><span class="font-mono text-xs text-mint">E-COMMERCE</span><span class="text-xs text-slate-500">2024</span></div><h3 class="text-xl font-bold">Modern Storefront</h3><p class="mt-3 text-sm leading-6 text-muted">A conversion-focused shopping experience with product filtering, cart and streamlined checkout.</p><div class="tags mt-5"><span>Next.js</span><span>Tailwind</span><span>Stripe</span></div><div class="mt-6 flex gap-5 text-sm font-bold"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="#" target="_blank" rel="noreferrer">Live demo ↗</a></div></div></article>
+        <article class="project-card"><div class="project-art art-three"><div class="phone-ui"><div class="phone-notch"></div><div class="phone-circle">✓</div><div class="phone-bar"></div><div class="phone-bar short"></div><div class="phone-button"></div></div></div><div class="p-6"><div class="mb-3 flex items-center justify-between"><span class="font-mono text-xs text-mint">PRODUCTIVITY</span><span class="text-xs text-slate-500">2024</span></div><h3 class="text-xl font-bold">TaskFlow App</h3><p class="mt-3 text-sm leading-6 text-muted">A lightweight team task manager with shared boards, due dates and real-time updates.</p><div class="tags mt-5"><span>JavaScript</span><span>Express</span><span>MongoDB</span></div><div class="mt-6 flex gap-5 text-sm font-bold"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="#" target="_blank" rel="noreferrer">Live demo ↗</a></div></div></article>
+      </div>
+      <p class="mt-6 text-xs text-slate-500">Project names, descriptions, dates and links are sample content — replace them with your own work.</p>
+    </section>
+
+    <section id="experience" class="section-wrap">
+      <div class="section-label">04 / THE JOURNEY</div><h2 class="section-title mb-10">Experience & education<span class="text-mint">.</span></h2>
+      <div class="timeline">
+        <div class="timeline-item"><span class="timeline-date">2024 — PRESENT</span><div><h3>Full-stack Developer <span class="text-mint">@ Company Name</span></h3><p>Build and maintain customer-facing applications, collaborate with design and product teams, and improve application performance and reliability.</p></div></div>
+        <div class="timeline-item"><span class="timeline-date">2022 — 2024</span><div><h3>Frontend Developer <span class="text-mint">@ Previous Company</span></h3><p>Delivered responsive web interfaces, integrated APIs and helped establish reusable UI patterns across projects.</p></div></div>
+        <div class="timeline-item"><span class="timeline-date">2018 — 2022</span><div><h3>Degree / Certification <span class="text-mint">@ Institution</span></h3><p>Studied computer science, software engineering or a relevant discipline. Add coursework, awards or certifications here.</p></div></div>
+      </div>
+    </section>
+
+    <section id="services" class="section-wrap">
+      <div class="section-label">05 / HOW I CAN HELP</div><h2 class="section-title mb-10">From idea to impact<span class="text-mint">.</span></h2>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="service-card"><span>✳</span><h3>Web development</h3><p>Fast, responsive websites and web applications built around your goals.</p></div>
+        <div class="service-card"><span>⌘</span><h3>API & backend</h3><p>Secure APIs, integrations, databases and backend systems that scale.</p></div>
+        <div class="service-card"><span>◈</span><h3>UI implementation</h3><p>Turning designs into accessible, pixel-conscious frontend experiences.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-wrap pb-28">
+      <div class="contact-panel grid gap-10 p-7 sm:p-10 md:grid-cols-[1fr_1fr] md:p-14">
+        <div><div class="section-label">06 / CONTACT</div><h2 class="section-title">Have a good one<br>in mind<span class="gradient-text">?</span></h2><p class="mt-5 max-w-md leading-7 text-muted">Have a project, opportunity or just want to say hello? Send a message. I'd love to hear what you're working on.</p><div class="mt-8 space-y-4 text-sm"><a class="contact-line" href="mailto:hello@example.com"><span>✉</span> hello@example.com</a><div class="contact-line"><span>⌖</span> Your City, Country</div><div class="flex gap-4 pt-2"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">Resume ↗</a></div></div></div>
+        <form id="contactForm" class="space-y-4"><label class="form-label">Your name<input required name="name" placeholder="Jane Smith" /></label><label class="form-label">Email address<input required type="email" name="email" placeholder="jane@company.com" /></label><label class="form-label">What can I help with?<textarea required name="message" rows="4" placeholder="Tell me a little about your project..."></textarea></label><button class="w-full rounded-xl bg-mint px-6 py-4 text-sm font-extrabold text-ink transition hover:-translate-y-1" type="submit">Send message ↗</button><p id="formMessage" class="text-xs text-muted" aria-live="polite">This form opens your email app — no data is stored on this website.</p></form>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-white/10 px-5 py-7"><div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 text-xs text-slate-500"><span>© <span id="year"></span> Alex Morgan. Built with care.</span><a href="#home" class="hover:text-mint">Back to top ↑</a><span class="font-mono">DESIGNED TO BUILD.</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

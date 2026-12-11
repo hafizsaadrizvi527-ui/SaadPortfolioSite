@@ -1,0 +1,28 @@
+ALEX MORGAN
+Full-stack Developer
+Your City, Country | hello@example.com | github.com/yourusername | linkedin.com/in/yourusername
+
+PROFILE
+Developer focused on building responsive, accessible and maintainable web applications. Replace this sample résumé with your own details.
+
+TECHNICAL SKILLS
+Frontend: HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS
+Backend: Node.js, Express, Python, REST APIs
+Databases: PostgreSQL, MongoDB, MySQL
+Tools: Git, GitHub, Docker, Figma
+
+EXPERIENCE
+Full-stack Developer — Company Name | 2024–Present
+• Add measurable achievements, responsibilities and technologies.
+
+Frontend Developer — Previous Company | 2022–2024
+• Add measurable achievements, responsibilities and technologies.
+
+EDUCATION
+Degree / Certification — Institution | Year
+
+PROJECTS
+Project Name — Briefly describe the problem, your contribution, technology and outcome.
+Project Name — Briefly describe the problem, your contribution, technology and outcome.
+
+This is a starter template. Replace all sample information before publishing.
