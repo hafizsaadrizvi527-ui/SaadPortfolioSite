@@ -1,25 +1,12 @@
-# Developer Portfolio Starter
+﻿# Saad's Portfolio
 
-A responsive developer portfolio built with semantic HTML, Tailwind CSS (CDN), custom CSS and vanilla JavaScript.
+A responsive personal portfolio for Saad, built with semantic HTML, Tailwind CSS (CDN), custom CSS and vanilla JavaScript. The supplied portrait is in `assets/saad.jpeg`.
 
 ## Run locally
-1. Extract the ZIP.
-2. Open `index.html` in a browser. For a local server, use VS Code Live Server or run `python -m http.server 8000` in this folder.
-3. Visit `http://localhost:8000`.
+1. Open `index.html` in a browser, or start a local server with `python -m http.server 8000`.
+2. Visit `http://localhost:8000`.
 
-## Personalize before publishing
-Search the project for `Alex Morgan`, `hello@example.com`, `Your City`, `Company Name`, and the sample project names. Replace them with your information.
+## Personal details
+Only Saad's name and supplied portrait were provided. The skills, projects, experience, interests and contact sections are intentionally left as prompts rather than filled with invented information. Update those sections in `index.html` with Saad's real details before publishing.
 
-- Update the hero, about section, location, education and stats.
-- Replace skills with the technologies you actually use.
-- Replace sample projects, dates, GitHub links and live demo links.
-- Update experience and certifications.
-- Replace `assets/resume.txt` with your résumé (PDF is recommended; update the download link in `index.html`).
-- Replace the email address in both `index.html` and `script.js`.
-- Add your real social profile URLs.
-
-## Notes
-- Tailwind is loaded from its CDN, so an internet connection is needed for Tailwind utility styles.
-- Google Fonts are also loaded online; the site has sensible fallback fonts.
-- The contact form uses `mailto:` and opens the visitor's email application. For direct submissions without an email app, connect a form service or your own backend.
-- No build step or package installation is required.
+Tailwind and Google Fonts load from external CDNs, so the design uses fallback fonts and needs an internet connection for Tailwind utility styles.

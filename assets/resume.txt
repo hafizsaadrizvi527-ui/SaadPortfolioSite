@@ -1,28 +1,17 @@
-ALEX MORGAN
-Full-stack Developer
-Your City, Country | hello@example.com | github.com/yourusername | linkedin.com/in/yourusername
+﻿SAAD
+Personal Portfolio
 
 PROFILE
-Developer focused on building responsive, accessible and maintainable web applications. Replace this sample résumé with your own details.
+Add Saad's personal introduction and professional summary.
 
-TECHNICAL SKILLS
-Frontend: HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS
-Backend: Node.js, Express, Python, REST APIs
-Databases: PostgreSQL, MongoDB, MySQL
-Tools: Git, GitHub, Docker, Figma
+SKILLS
+Add confirmed skills, tools and technologies.
 
-EXPERIENCE
-Full-stack Developer — Company Name | 2024–Present
-• Add measurable achievements, responsibilities and technologies.
-
-Frontend Developer — Previous Company | 2022–2024
-• Add measurable achievements, responsibilities and technologies.
-
-EDUCATION
-Degree / Certification — Institution | Year
+EXPERIENCE AND EDUCATION
+Add roles, education, dates and achievements that Saad wants to share.
 
 PROJECTS
-Project Name — Briefly describe the problem, your contribution, technology and outcome.
-Project Name — Briefly describe the problem, your contribution, technology and outcome.
+Add project names, descriptions, technologies and links.
 
-This is a starter template. Replace all sample information before publishing.
+CONTACT
+Add Saad's preferred email and social profile links.
